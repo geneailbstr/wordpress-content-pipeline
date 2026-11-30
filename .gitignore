@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Runtime data
+queue/
+logs/
+content/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
